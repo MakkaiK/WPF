@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "wpfdoga", "wpfdoga\wpfdoga.csproj", "{028E8FE6-219F-4AA8-A12B-F8B9B6737CCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{028E8FE6-219F-4AA8-A12B-F8B9B6737CCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{028E8FE6-219F-4AA8-A12B-F8B9B6737CCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{028E8FE6-219F-4AA8-A12B-F8B9B6737CCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{028E8FE6-219F-4AA8-A12B-F8B9B6737CCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07BA776C-5A7A-4E90-AEC3-1D90206C44D8}
+	EndGlobalSection
+EndGlobal
